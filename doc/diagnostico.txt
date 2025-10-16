@@ -1,0 +1,19 @@
+# Comandos para diagnosticar el error
+
+# 1. Ver logs del contenedor web (PHP/Apache)
+docker compose logs web
+
+# 2. Ver logs en tiempo real
+docker compose logs -f web
+
+# 3. Entrar al contenedor para revisar
+docker compose exec web bash
+
+# 4. Ver logs de Apache dentro del contenedor (si entras con exec)
+tail -f /var/log/apache2/error.log
+
+# 5. Ver logs de PHP
+tail -f /var/log/apache2/error.log | grep PHP
+
+# 6. Reiniciar solo el servicio web
+docker compose restart web

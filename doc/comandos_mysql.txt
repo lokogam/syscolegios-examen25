@@ -1,0 +1,22 @@
+# Comandos para actualizar la tabla manualmente desde la terminal
+
+# 1. Conectar al contenedor de MySQL
+docker compose exec db mysql -u root -p
+
+# 2. Cuando te pida la contraseña, escribe: root
+
+# 3. Seleccionar la base de datos:
+USE examen25;
+
+# 4. Verificar estructura actual:
+DESCRIBE notasa25;
+
+# 5. Agregar columnas faltantes (ejecutar una por una):
+ALTER TABLE notasa25 ADD COLUMN promedio FLOAT NOT NULL DEFAULT 0;
+ALTER TABLE notasa25 ADD COLUMN fecha_ingreso DATE NULL;
+
+# 6. Verificar estructura actualizada:
+DESCRIBE notasa25;
+
+# 7. Salir:
+exit;

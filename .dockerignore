@@ -1,0 +1,10 @@
+.git
+.gitignore
+README.md
+Dockerfile
+docker-compose.yml
+.dockerignore
+comandos.txt
+node_modules
+.DS_Store
+Thumbs.db

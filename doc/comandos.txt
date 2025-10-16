@@ -1,0 +1,27 @@
+# Comandos para ejecutar en tu terminal
+
+# 1. Ir a la carpeta del proyecto
+cd "c:\Users\GAMBOA\Downloads\Examen25\Examen25"
+
+# 2. Parar contenedores existentes (si los hay)
+docker compose down
+
+# 3. Reconstruir y ejecutar con la nueva configuración (SIN CACHE)
+docker compose up -d --build --force-recreate
+
+# 4. Verificar que los contenedores estén ejecutándose
+docker ps
+
+# 5. Ver logs del contenedor web para diagnosticar errores
+docker compose logs web
+
+# 6. Ver logs en tiempo real
+docker compose logs -f web
+
+# 7. Si hay errores, reiniciar el servicio web
+docker compose restart web
+
+# Acceder a la aplicación:
+# http://localhost:8080/ (página principal)
+# http://localhost:8080/test.php (página de prueba)
+# http://localhost:8080/ExamenDePrueba.php (tu aplicación)
